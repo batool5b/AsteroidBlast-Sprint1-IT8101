@@ -1,0 +1,50 @@
+:root {
+}
+
+.container {
+    flex-grow: 1;
+}
+
+.top-bar {
+    flex-grow: 0;
+    height: 75px;
+    background-color: rgba(0, 0, 0, 0.24);
+}
+
+.live-icon {
+    flex-grow: 0;
+    flex-direction: column;
+    width: 85px;
+    background-image: url("project://database/Assets/Sprites/ship.png?fileID=-4360530552843628718&guid=887753dd2f27bcb45ba599239d4121ac&type=3#ship_0");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.btn {
+    background-color: rgb(255, 255, 255);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    -unity-font-definition: url("project://database/Assets/font/Orbitron/Orbitron-Bold.ttf?fileID=12800000&guid=f6297ee623bccd347b353e7afd38768a&type=3#Orbitron-Bold");
+    font-size: 26px;
+    width: 352px;
+    margin-bottom: 5px;
+}
+
+
+
+
+
+
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,27 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/BaseStyles.uss?fileID=7433441132597879392&amp;guid=f958bb8018e58df478cd4ea375571061&amp;type=3#BaseStyles"/>
+    <ui:VisualElement name="Container" class="container">
+        <ui:VisualElement name="TopBar" class="top-bar" style="height: 80px; flex-direction: row; flex-wrap: wrap; align-items: stretch; padding-top: 10px; padding-right: 25px; padding-bottom: 10px; padding-left: 25px; background-color: rgba(0, 0, 0, 0.12);">
+            <ui:Label text="Score:" name="ScoreLabel" style="color: rgb(255, 255, 255); font-size: 30px; -unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Black.ttf?fileID=12800000&amp;guid=6da649a1a6a33304e9ca27d307d3bb8b&amp;type=3#Orbitron-Black&quot;);"/>
+            <ui:Label text="000" name="ScoreValue" data-source-type="ScoreManager, Assembly-CSharp" style="color: rgb(255, 255, 255); font-size: 30px; -unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Regular.ttf?fileID=12800000&amp;guid=15a4d52228dc0d943bcdf06e19628f3f&amp;type=3#Orbitron-Regular&quot;);">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="score" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement name="Space" style="flex-grow: 1;"/>
+            <ui:VisualElement name="LivesIcon" class="live-icon" style="padding-right: 5px;"/>
+            <ui:Label text="0" name="LivesValue" data-source-type="ScoreManager, Assembly-CSharp" style="color: rgb(255, 255, 255); font-size: 30px; -unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Regular.ttf?fileID=12800000&amp;guid=15a4d52228dc0d943bcdf06e19628f3f&amp;type=3#Orbitron-Regular&quot;);">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="currentLives" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:VisualElement name="GameOver" class="hidden" style="-unity-background-scale-mode: scale-to-fit; top: 0; left: 0; right: 0; bottom: 0; position: absolute; align-items: center; justify-content: center; color: rgb(56, 56, 56); background-color: rgb(20, 44, 64);">
+            <ui:VisualElement name="CenterPanel" style="flex-grow: 0; width: 50%; height: 650px; align-items: center; align-self: auto; align-content: auto; justify-content: center; background-color: rgba(0, 0, 0, 0.42); flex-direction: column;">
+                <ui:Label text="GameOver" style="-unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Black.ttf?fileID=12800000&amp;guid=6da649a1a6a33304e9ca27d307d3bb8b&amp;type=3#Orbitron-Black&quot;); color: rgb(255, 255, 255); -unity-text-align: middle-center; font-size: 90px; margin-bottom: 40px;"/>
+                <ui:Button text="Retry" name="RetryBtn" class="btn"/>
+                <ui:Button text="Exit To Desktop" name="ExitBtn" style="background-color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; padding-top: 20px; padding-bottom: 20px; padding-left: 20px; padding-right: 20px; -unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Bold.ttf?fileID=12800000&amp;guid=f6297ee623bccd347b353e7afd38768a&amp;type=3#Orbitron-Bold&quot;); font-size: 26px; width: 352px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

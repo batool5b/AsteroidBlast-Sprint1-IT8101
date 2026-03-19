@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/Menu/menu_background.png?fileID=5572937966038668630&amp;guid=76a8abb959a078346a180f974f1c56a9&amp;type=3#menu_background_0&quot;); justify-content: flex-start; align-items: center;">
+        <ui:VisualElement style="flex-grow: 1; height: 70px; width: 95%; align-items: center; justify-content: center; background-image: url(&quot;project://database/Assets/Sprites/Menu/Logo.png?fileID=1404028623067837608&amp;guid=bb6c0b04ed8f49543862ffa40dffaa56&amp;type=3#Logo_0&quot;); -unity-background-scale-mode: scale-to-fit;"/>
+        <ui:VisualElement style="flex-grow: 1; flex-direction: row; align-items: auto; flex-wrap: wrap; width: 100%; justify-content: space-around; align-content: center; align-self: auto;">
+            <ui:VisualElement style="flex-grow: 0; height: auto; width: 100%; flex-direction: row; align-self: center; align-items: center; justify-content: center; -unity-font-definition: url(&quot;project://database/Assets/font/Orbitron/Orbitron-Black.ttf?fileID=12800000&amp;guid=6da649a1a6a33304e9ca27d307d3bb8b&amp;type=3#Orbitron-Black&quot;); font-size: 40px;">
+                <ui:Button text="Play" selectable="true" name="PlayBtn" style="white-space: pre; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 47px; border-top-right-radius: 47px; border-bottom-right-radius: 47px; border-bottom-left-radius: 47px; padding-top: 33px; padding-right: 60px; padding-bottom: 33px; padding-left: 60px; width: 585px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Sprites/Menu/ship_blur.png?fileID=-3581772568529943322&amp;guid=ff880c143ccb006448670ee043ef0131&amp;type=3#ship_blur_0&quot;); width: 430px; height: 353px; min-width: 80px; min-height: 100px; max-width: none; max-height: none; align-items: stretch; align-self: stretch; position: absolute; top: 283px; left: 2088px; right: 44px; bottom: 68px; justify-content: space-between;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
